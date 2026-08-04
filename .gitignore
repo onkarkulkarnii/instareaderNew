@@ -1,0 +1,21 @@
+# ---- Build output ----
+bin/
+obj/
+*.user
+
+# ---- Visual Studio ----
+.vs/
+
+# ---- Runtime data that must NEVER be committed ----
+# The accounts workbook holds Instagram credentials.
+accounts.xlsx
+# Chrome automation profile = a logged-in session (cookies).
+ChromeProfile/
+# Generated per-run outputs.
+*_posts_*.xlsx
+output.txt
+*.txt
+
+# ---- Shareable/published builds (regenerate with `dotnet publish`) ----
+instareader-share/
+*.zip
